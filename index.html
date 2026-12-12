@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>❤️ Xabar</title>
+<style>
+* {box-sizing:border-box}
+body {
+ margin:0;
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ background:radial-gradient(circle at top,#54245e,#160d2d 55%,#05050e);
+ font-family:Arial,sans-serif;
+ color:white;
+ overflow:hidden;
+}
+.heart {
+ position:fixed;
+ color:#ff77bd;
+ font-size:22px;
+ animation:float 7s linear infinite;
+ opacity:.7;
+}
+@keyframes float {
+ from {transform:translateY(110vh) rotate(0deg)}
+ to {transform:translateY(-15vh) rotate(360deg)}
+}
+.phone {
+ width:330px;
+ min-height:570px;
+ background:linear-gradient(145deg,#292936,#090910);
+ border:3px solid #777;
+ border-radius:42px;
+ padding:13px;
+ box-shadow:0 25px 70px #000,0 0 35px #d44ca855;
+ transform:perspective(1000px) rotateY(-5deg);
+}
+.screen {
+ background:#101018;
+ border-radius:30px;
+ min-height:535px;
+ padding:22px 14px;
+ overflow:hidden;
+}
+.top {text-align:center;color:#aaa;font-size:12px}
+.avatar {
+ margin:22px auto 8px;
+ width:58px;height:58px;
+ border-radius:50%;
+ background:linear-gradient(135deg,#ff76b8,#8956ff);
+ display:grid;place-items:center;
+ font-size:27px;
+}
+h3 {text-align:center;margin:5px}
+.sub {text-align:center;color:#aaa;font-size:12px}
+.date {text-align:center;color:#777;font-size:11px;margin:22px}
+.msg {
+ background:#30303d;
+ padding:12px 14px;
+ border-radius:18px 18px 18px 5px;
+ margin:12px 0;
+ max-width:95%;
+ font-size:14px;
+ line-height:1.5;
+ opacity:0;
+ transform:translateY(20px);
+ animation:show .7s forwards;
+}
+.msg:nth-of-type(1){animation-delay:1s}
+.msg:nth-of-type(2){animation-delay:3s}
+.msg:nth-of-type(3){animation-delay:5s}
+.msg:nth-of-type(4){animation-delay:7s}
+@keyframes show {
+ to {opacity:1;transform:translateY(0)}
+}
+.note {
+ text-align:center;color:#888;font-size:10px;
+ margin-top:22px;
+}
+</style>
+</head>
+<body>
+
+<div class="phone">
+<div class="screen">
+<div class="top">9:41  ● ● ●</div>
+<div class="avatar">❤️</div>
+<h3>Muhammad</h3>
+<div class="sub">Xabarlar namunasi</div>
+<div class="date">Bugun, 23:41</div>
+
+<div class="msg">
+Muhammad, mani nimaga tashab ketiz? 🥺
+</div>
+<div class="msg">
+Sizi juda sog'indim... ❤️
+</div>
+<div class="msg">
+Har kuni sizni eslayman. 😔
+</div>
+<div class="msg">
+Qaniydi yana avvalgidek gaplashsak... 💔
+</div>
+
+<div class="note">❤️ Hazil uchun yaratilgan sahnalashtirilgan xabarlar</div>
+</div>
+</div>
+
+<script>
+for(let i=0;i<18;i++){
+ let h=document.createElement('div');
+ h.className='heart';
+ h.textContent='♥';
+ h.style.left=Math.random()*100+'vw';
+ h.style.animationDelay=Math.random()*7+'s';
+ h.style.animationDuration=(5+Math.random()*6)+'s';
+ document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
